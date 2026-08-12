@@ -1,0 +1,43 @@
+# ---- Agent / assistant working files ----
+.claude/
+.claudian/
+.superpowers/
+.agent/
+.agents/
+.cursor/
+.aider*
+.windsurf/
+AGENTS.md
+
+# Plan & session artifacts
+plans/
+plan/
+*.plan.md
+PLAN.md
+PLANS.md
+*-plan.md
+.plans/
+sessions/
+*.session.json
+*.inputs.json
+*.meta.json
+
+# ---- Obsidian ----
+.obsidian/
+.trash/
+
+# ---- Backups & archives ----
+*.zip
+*.tar.gz
+backup/
+backups/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editors ----
+.vscode/
+.idea/
+*.swp

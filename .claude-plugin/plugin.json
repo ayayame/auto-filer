@@ -1,0 +1,8 @@
+{
+  "name": "auto-filer",
+  "description": "Auto-tags and files loose Obsidian notes into your folder structure, with an opt-in full-vault audit mode.",
+  "version": "1.0.0",
+  "author": { "name": "ayayame" },
+  "homepage": "https://github.com/ayayame/auto-filer",
+  "keywords": ["obsidian", "notes", "pkm", "organization", "tagging"]
+}
